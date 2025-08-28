@@ -1,0 +1,25 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+def greet_user(name):
+    greetings = ["Hello", "Hi", "Hey"]
+    greeting = random.choice(greetings)
+    print(f"{greeting}, {name}!")
+
+favorite_fruits = ["apple", "banana", "orange", "grape", "watermelon"]
+random_fruit = random.choice(favorite_fruits)
+print(f"My favorite fruit is {random_fruit}")
+
+for i in range(5):
+    num = generate_random_number()
+    if num % 2 == 0:
+        print(f"{num} is an even number")
+    else:
+        print(f"{num} is an odd number")
+
+user_name = input("What is your name? ")
+greet_user(user_name)
+```
